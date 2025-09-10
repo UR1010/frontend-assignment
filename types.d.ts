@@ -1,0 +1,1 @@
+export type Item = { id: string | number; title: string; description?: string; category?: string; price?: number; rating?: number; [key: string]: any; };

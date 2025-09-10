@@ -1,0 +1,1 @@
+# Next.js Frontend Assignment\n\n## Setup\n\n1. Copy the provided `data.json` into `/data/data.json`.\n2. Install dependencies:\n```bash\nnpm install\n```\n3. Run locally:\n```bash\nnpm run dev\n```\nOpen http://localhost:3000\n\n## Features\n- Local API at `/api/data` with search, sort, filter, pagination\n- Frontend card + row views\n- Debounced search, loading/error states\n

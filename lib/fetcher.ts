@@ -1,0 +1,1 @@
+export async function getData(params: Record<string,string|number>) { const url = new URL('/api/data', typeof window === 'undefined' ? 'http://localhost:3000' : window.location.origin); Object.entries(params).forEach(([k,v]) => url.searchParams.set(k, String(v))); const res = await fetch(url.toString()); if (!res.ok) throw new Error('fetch error'); return res.json(); }
